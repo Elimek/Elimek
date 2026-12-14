@@ -9,7 +9,9 @@
 <p align="center">
   <b>Elimek</b> · AI Engineer / AI Scientist
   <br>
-  <sub>搞 AI Agent、RAG、多智能體系統。以 project 為單位堆疊知識與技能。</sub>
+  <sub>AI Engineer in Hong Kong — I build LLM agents and ecommerce automation (Shopify / Magento) that run in production.</sub>
+  <br>
+  <sub>Contact: <a href="mailto:22451455@life.hkbu.edu.hk">22451455@life.hkbu.edu.hk</a></sub>
 </p>
 
 <p align="center">
@@ -22,7 +24,8 @@
 
 ## 關於我
 
-- 專注 LLM / Agentic AI / RAG / Multi-Agent orchestration
+- AI Engineer based in Hong Kong；專注 LLM / Agentic AI / RAG / Multi-Agent orchestration
+- Ecommerce automation 實戰：Shopify / Magento、客服與結賬 Agent（production workflow 脫敏 demo 見精選）
 - 用 **project-based** 的方式經營知識庫與技能庫
 - 每個 repo 對應一套可運行的能力，skills 掛在 project 下面，隨時可展示、可移植
 - 相信「拆了再修，通常更好」
@@ -46,9 +49,12 @@ current_focus:
 
 | | |
 |---|---|
-| 📈 **Stock Breakout Multi-Agent**<br>多智能體股票突破掃描 | [→](https://github.com/Elimek/stock-breakout-multi-agent) |
-| 🧠 **Dan Koe Perspective**<br>AI 思維框架技能 | [→](https://github.com/Elimek/dan-koe-perspective) |
+| 🎧 **Support Agent Demo**<br>客服 Agent：routing gate + fact pack，編造事實一票否決 | [→](https://github.com/Elimek/support-agent-demo) |
+| 🛒 **Checkout Rescue Demo**<br>結賬 Agent：棄單評分 + 人工審核草稿，不自動發送 | [→](https://github.com/Elimek/checkout-rescue-demo) |
+| 🧭 **OPC Board**<br>一人公司作業系統，deployable SKILLs | [→](https://github.com/Elimek/opc-board) |
 | 🔍 **Weibo RAG Pipeline**<br>RAG pipeline for weibo data | [→](https://github.com/Elimek/weibo-rag-pipeline) |
+| 🧠 **Dan Koe Perspective**<br>AI 思維框架技能 | [→](https://github.com/Elimek/dan-koe-perspective) |
+| 📈 **Stock Breakout Multi-Agent**<br>多智能體股票突破掃描 | [→](https://github.com/Elimek/stock-breakout-multi-agent) |
 
 <br>
 
