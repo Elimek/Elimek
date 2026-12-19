@@ -7,7 +7,7 @@
   <br>
   <b>I build LLM agents for ecommerce that run in production — eval first, draft-only by default, no fabricated facts.</b>
   <br>
-  <sub>Contact: <a href="mailto:22451455@life.hkbu.edu.hk">22451455@life.hkbu.edu.hk</a> · Site: <a href="https://elimek.pages.dev">elimek.pages.dev</a></sub>
+  <sub>Site: <a href="https://elimek.pages.dev">elimek.pages.dev</a> · Contact via the site or GitHub</sub>
 </p>
 
 ---
