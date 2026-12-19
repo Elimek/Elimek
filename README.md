@@ -54,7 +54,6 @@ current_focus:
 | 🧭 **OPC Board**<br>一人公司作業系統，deployable SKILLs | [→](https://github.com/Elimek/opc-board) |
 | 🔍 **Weibo RAG Pipeline**<br>RAG pipeline for weibo data | [→](https://github.com/Elimek/weibo-rag-pipeline) |
 | 🧠 **Dan Koe Perspective**<br>AI 思維框架技能 | [→](https://github.com/Elimek/dan-koe-perspective) |
-| 📈 **Stock Breakout Multi-Agent**<br>多智能體股票突破掃描 | [→](https://github.com/Elimek/stock-breakout-multi-agent) |
 
 <br>
 
