@@ -3,95 +3,68 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=B07A8A&background=FFF0F300&center=true&vCenter=true&width=500&lines=AI+Engineer+%7C+LLM+%26+Agentic+AI;Project-based+knowledge+workflow;RAG+%2B+Self-improving+loops;Multi-Agent+Orchestration" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <b>Elimek</b> · AI Engineer / AI Scientist
+  <b>Elimek</b> · AI Engineer in Hong Kong
   <br>
-  <sub>AI Engineer in Hong Kong — I build LLM agents and ecommerce automation (Shopify / Magento) that run in production.</sub>
+  <b>I build LLM agents for ecommerce that run in production — eval first, draft-only by default, no fabricated facts.</b>
   <br>
-  <sub>Contact: <a href="mailto:22451455@life.hkbu.edu.hk">22451455@life.hkbu.edu.hk</a></sub>
+  <sub>Contact: <a href="mailto:22451455@life.hkbu.edu.hk">22451455@life.hkbu.edu.hk</a> · Site: <a href="https://elimek.pages.dev">elimek.pages.dev</a></sub>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Elimek&style=flat-square&color=FFB5C2" alt="visitors" />
-</p>
-
-<br>
 
 ---
 
-## 關於我
+## Proof, not adjectives
 
-- AI Engineer based in Hong Kong；專注 LLM / Agentic AI / RAG / Multi-Agent orchestration
-- Ecommerce automation 實戰：Shopify / Magento、客服與結賬 Agent（production workflow 脫敏 demo 見精選）
-- 用 **project-based** 的方式經營知識庫與技能庫
-- 每個 repo 對應一套可運行的能力，skills 掛在 project 下面，隨時可展示、可移植
-- 相信「拆了再修，通常更好」
+- **Support-agent demo eval: 20/20** on its public eval set — drafts must pass a routing gate and a verified fact pack; a fabricated fact vetoes the whole draft.
+- The demos below are de-sensitised versions of **real production workflows** (Shopify / Magento support and checkout). No keys, no customer data, no unpublished numbers.
+- Working style is public: every production failure becomes a regression test and a written post-mortem with an interview-ready story.
+
+## Now — a 90-day public build log (20 Dec 2026 → 19 Mar 2027)
+
+One shippable work per week, in the open. Current arc:
+
+1. Production support agents: eval harnesses, stale-state guards, human-approval gates
+2. Sub-agent orchestration on real tasks: brief → dispatch → independent verification
+3. Turning the methods into small sellable products (first one live: the 100x Optimization Prompt Pack)
+
+## Featured work
+
+| Project | What it proves |
+|---|---|
+| 🎧 **[Support Agent Demo](https://github.com/Elimek/support-agent-demo)** | Customer-support agent that drafts replies with a routing gate + verified fact pack, strict word caps, and an eval harness that vetoes fabricated facts. Eval: 20/20. |
+| 🧪 **[Eval & Harness Lab](https://github.com/Elimek/synthetic-cs-draft-checks)** | Synthetic fixtures for the unglamorous part of production agents: [draft checks](https://github.com/Elimek/synthetic-cs-draft-checks), [harness sensitivity audit](https://github.com/Elimek/harness-sensitivity-audit), [ticket-queue harness](https://github.com/Elimek/ticket-queue-harness), [memory fixtures](https://github.com/Elimek/synthetic-cs-draft-memory-checks). All data synthetic; nothing connects to a real store or mailbox. |
+| 🛒 **[Checkout Rescue Demo](https://github.com/Elimek/checkout-rescue-demo)** | Checkout agent that scores abandoned checkouts and prepares recovery drafts for human review — no auto-send. Built from a production ecommerce workflow. |
+| 🔁 **[Idempotent Returns Guard](https://github.com/Elimek/idempotent-returns-guard)** | Offline guard fixture for Shopify's 2027-01 returns mutations (`returnRequest` / `returnCreate` / `returnProcess`): idempotency keys, synthetic orders only, and a human-approval gate before any refund step. |
+| 🧭 **[OPC Board](https://github.com/Elimek/opc-board)** | One-person-company operating system: Naval, Buffett, Musk, Dan Koe and others distilled into deployable SKILLs. |
+| 🔍 **[Weibo RAG Pipeline](https://github.com/Elimek/weibo-rag-pipeline)** | Personal RAG knowledge base over Weibo history — full crawl, Chinese embeddings, precise time-based retrieval. |
+
+More skills and perspective repos: [Dan Koe Perspective](https://github.com/Elimek/dan-koe-perspective) · [Lidangzzz Perspective](https://github.com/Elimek/lidangzzz-perspective) · [UI Skill](https://github.com/Elimek/ui-skill) · [Stock Breakout Multi-Agent](https://github.com/Elimek/stock-breakout-multi-agent) · [JobsDB Insight](https://github.com/Elimek/jobsdb-insight-web)
+
+## How I work
+
+1. **Eval before ship.** If it has no test set, it is a demo, not a product.
+2. **Draft-only by default.** Anything that sends, refunds, or moves money stops at a human-approval gate.
+3. **Failures are assets.** Every bug gets a regression test that pins it, and a post-mortem written to be retold.
+4. **Public, but de-sensitised.** Methods and fixtures are open; keys, customer PII and unpublished financials never leave the building.
 
 ```yaml
 stack:
-  - LLMs & tool-use
+  - LLM agents & tool-use (Python, TypeScript)
+  - Eval harnesses & regression fixtures
   - RAG & retrieval pipelines
-  - Multi-agent orchestration
-  - Fine-tuning & LoRA
-  - Self-improving workflows
+  - Multi-agent orchestration (brief / dispatch / verify)
+  - Ecommerce: Shopify, Magento, Freshdesk
+  - Prototyping: Rust Shopify Functions, Cloudflare Workers
 current_focus:
-  - Memory / RAG 內容同步到 GitHub
-  - Skills manifest 與 project 綁定
-  - Agentic 系統實戰
+  - Production agent evaluation & stale-state failure modes
+  - Sub-agent orchestration on real work, verified against raw data
+  - Small digital products built from production methods
 ```
-
-<br>
-
-## 精選專案
-
-| | |
-|---|---|
-| 🎧 **Support Agent Demo**<br>客服 Agent：routing gate + fact pack，編造事實一票否決 | [→](https://github.com/Elimek/support-agent-demo) |
-| 🛒 **Checkout Rescue Demo**<br>結賬 Agent：棄單評分 + 人工審核草稿，不自動發送 | [→](https://github.com/Elimek/checkout-rescue-demo) |
-| 🧭 **OPC Board**<br>一人公司作業系統，deployable SKILLs | [→](https://github.com/Elimek/opc-board) |
-| 🔍 **Weibo RAG Pipeline**<br>RAG pipeline for weibo data | [→](https://github.com/Elimek/weibo-rag-pipeline) |
-| 🧠 **Dan Koe Perspective**<br>AI 思維框架技能 | [→](https://github.com/Elimek/dan-koe-perspective) |
-| 📈 **Stock Breakout Multi-Agent**<br>多智能體股票突破掃描 | [→](https://github.com/Elimek/stock-breakout-multi-agent) |
-
-<br>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Elimek&show_icons=true&theme=shadow_red&hide_border=true&count_private=true&include_all_commits=true&bg_color=FFF0F3&title_color=B07A8A&text_color=8B5E6B&icon_color=FFB5C2&border_color=FFCDD4&border_radius=16" height="160em" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elimek&layout=compact&theme=shadow_red&hide_border=true&langs_count=8&bg_color=FFF0F3&title_color=B07A8A&text_color=8B5E6B&border_color=FFCDD4&border_radius=16" height="160em" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Elimek&theme=shadow_red&hide_border=true&background=FFF0F3&stroke=FFB5C2&ring=FFB5C2&fire=FF9AAE&currStreakLabel=B07A8A&sideLabels=B07A8A&dates=8B5E6B&border_radius=16" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Elimek&theme=github-light&hide_border=true&area=true&color=FFB5C2&line=FFB5C2&point=B07A8A&bg_color=FFF5F7&title_color=B07A8A&custom_title=%20" width="95%" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Elimek/Elimek/output/github-contribution-grid-snake-dark.svg" width="70%" alt="snake" />
-</p>
-
-<br>
-
 <div align="center">
-  <sub>☕ + ✨ = 🚀</sub>
-  <br>
-  <sub>made with 🎀 light pink & glass vibes</sub>
-
-
-## Knowledge Base
-
-| | |
-|---|---|
-| 🧠 **Skills** | [→](https://github.com/Elimek/Elimek/tree/main/knowledge/skills) |
-| 📂 **Projects** | [→](https://github.com/Elimek/Elimek/tree/main/knowledge/projects) |
-| 💾 **Memory** | [→](https://github.com/Elimek/Elimek/tree/main/knowledge/memory) |
-| 📋 **Methodology** | [→](https://github.com/Elimek/Elimek/tree/main/knowledge/methodology) |
-
+  <sub>☕ + ✨ = 🚀 · made with 🎀 light pink & glass vibes</sub>
 </div>
